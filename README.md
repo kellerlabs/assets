@@ -19,6 +19,9 @@ homeracker-exclusive/   # Source-available
 └── models/             # MakerWorld description images
     └── <model>/makerworld/images/
 
+astronomican/           # MIT
+└── models/<model>/     # README photos
+
 kellerlab/              # KellerLab org assets
 └── gridfinity-specification/  # Mirror of grizzie17's spec, CC BY 4.0
 ```
@@ -29,6 +32,7 @@ Each top-level folder has its own license:
 
 - `homeracker/` — [CC BY-SA 4.0](homeracker/LICENSE)
 - `homeracker-exclusive/` — [Source-available](homeracker-exclusive/LICENSE)
+- `astronomican/`: [MIT](astronomican/LICENSE)
 - `kellerlab/gridfinity-specification/`: [CC BY 4.0](kellerlab/gridfinity-specification/LICENSE), third-party work by grizzie17
 
 ## Usage
