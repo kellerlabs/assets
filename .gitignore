@@ -2,3 +2,6 @@ DESCRIPTION.html
 .vscode/
 .venv/
 *.xcf
+
+# Photo archives get unpacked, never committed
+*.zip
