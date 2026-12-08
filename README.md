@@ -45,6 +45,10 @@ Reference images via `raw.githubusercontent.com`:
 
 See [image-hosting-assets-repo](https://github.com/kellerlabs/homeracker/blob/main/docs/decisions/image-hosting-assets-repo.md) for design rationale.
 
+### 📸 Adding photos
+
+Drop photos or a zip at the repo root and tell the agent. The [add-photos skill](.claude/skills/add-photos/SKILL.md) names, sorts and pushes them, then links them in the docs being worked on.
+
 ## 🚀 Quick Start
 
 This repo enforces [pre-commit](https://pre-commit.com/) hooks to auto-optimize images on commit.
