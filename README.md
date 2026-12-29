@@ -12,8 +12,9 @@ common/                 # Shared across projects
 
 homeracker/             # CC BY-SA 4.0
 ├── img/                # README + GitHub Pages images
-└── models/             # MakerWorld description images
-    └── <model>/makerworld/images/
+└── models/             # MakerWorld description images, README photos
+    ├── <model>/makerworld/images/
+    └── crates/drafts/  # Design history: sources, STLs and pictures
 
 homeracker-exclusive/   # Source-available
 └── models/             # MakerWorld description images

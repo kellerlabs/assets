@@ -1,0 +1,31 @@
+OpenSCAD version 2026.11.21
+ok   crate_lower: [62.0, 62.0, 39.4] mm, 19.38 cm3, 19.4 mm2 steeper than 45 deg, sha e6841ef2122a
+ok   crate_upper: [61.6, 62.0, 27.0] mm, 17.51 cm3, 3.5 mm2 steeper than 45 deg, sha 95175c1d225b
+ok   splice_bar: [19.0, 34.3, 8.3] mm, 2.77 cm3, 59.1 mm2 steeper than 45 deg, sha ee5a5da7a907
+ok   latch_5_TPU: [19.0, 27.8, 3.54] mm, 1.18 cm3, 30.3 mm2 steeper than 45 deg, sha 0ccb6ba30878
+ok   crates stacked: touch
+ok   pin in ribs: free
+ok   pin in splice bar: free
+ok   splice bar pulled straight out: blocked
+ok   splice bar out 0 up 0: free
+ok   splice bar out 0 up 1.5: free
+ok   splice bar out 0 up 3: free
+ok   splice bar out 0.8 up 3.8: free
+ok   splice bar out 1.6 up 4.6: free
+ok   splice bar out 2.5 up 4.6: free
+ok   splice bar out 3.5 up 4.6: free
+ok   splice bar out 5 up 4.6: free
+ok   splice bar out 7 up 4.6: free
+ok   splice bar out 9 up 4.6: free
+ok   latch turned 0 deg, 0mm back: free
+ok   latch turned 0 deg, 1.1mm back: free
+ok   latch turned 20 deg, 0mm back: free
+ok   latch turned 20 deg, 1.1mm back: free
+ok   latch turned 45 deg, 0mm back: free
+ok   latch turned 45 deg, 1.1mm back: free
+ok   latch turned 70 deg, 0mm back: free
+ok   latch turned 70 deg, 1.1mm back: free
+ok   latch turned 90 deg, 0mm back: free
+ok   latch turned 90 deg, 1.1mm back: free
+ok   latch turned 120 deg, 0mm back: free
+ok   latch turned 120 deg, 1.1mm back: free
