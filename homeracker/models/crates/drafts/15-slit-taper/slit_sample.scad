@@ -7,6 +7,7 @@ clash_i = 0;
 KL_CRATE_LABEL_SLIT_WIDTH = KL_CRATE_LABEL_FOOT_WIDTH + 0.3;
 KL_CRATE_LABEL_SLIT_FRONT = KL_CRATE_WALL_STRENGTH + KL_CRATE_LABEL_THICKNESS + 0.3;
 ends = [2.1, 2.0, 1.9];  // slit thickness at its bottom
+cuts = false;  // gaps in the lowest millimeter, so the strip warps less
 pitch = 30;
 height = 32;
 SLOPE_Z = KL_CRATE_SINK + KL_CRATE_RIM_STRENGTH;
@@ -31,6 +32,7 @@ module slit(end) {
 module strip() difference() {
   zrot(-90) xrot(90) linear_extrude(3 * pitch, center = true)
     polygon([[0, 0], [7.2, 0], [10, 2.8], [10, SLOPE_Z], [KL_CRATE_WALL_STRENGTH, SLOPE_Z + 10 - KL_CRATE_WALL_STRENGTH], [KL_CRATE_WALL_STRENGTH, height], [0, height]]);
+  if (cuts) xcopies(10, n = 8) cuboid([2, 40, 2], anchor = CENTER);  // 1mm above the print bed
   for (i = [0:2]) right((i - 1) * pitch) {
     slit(ends[i]);
     translate([0, -0.4, 20]) xrot(-90) zrot(180) linear_extrude(1) text(str_format(ends[i]), size = 7, font = KL_FONT_HEADING, halign = "center", valign = "center");

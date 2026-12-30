@@ -1,6 +1,6 @@
 # 🗃️ Crate Drafts
 
-Design history of the [HomeRacker crates](https://github.com/kellerlabs/homeracker/blob/main/models/crates/README.md): 16 rounds, each with its OpenSCAD source and pictures, from round 7 on also with print files. The maintained model lives in the homeracker repo.
+Design history of the [HomeRacker crates](https://github.com/kellerlabs/homeracker/blob/main/models/crates/README.md): 24 rounds, each with its OpenSCAD source and pictures, from round 7 on also with print files. The maintained model lives in the homeracker repo.
 
 | Round | Adds |
 |---|---|
@@ -18,8 +18,16 @@ Design history of the [HomeRacker crates](https://github.com/kellerlabs/homerack
 | 12-flush-back | Cradle flush with the wall, printed and approved |
 | 13-round-edges | Rounded latch and splice bar, latch 5 |
 | 14-round-ribs | Rounded rib edges, base of the maintained model |
-| 15-slit-taper | Label slits that get tight towards the bottom, three variants to test |
+| 15-slit-taper | Label slits that get tight towards the bottom and plates with other feet, the grip depends on where the seam lands |
 | 16-lip-grooves | Grooves for stacking lips in the underside of Gridfinity crate and lid |
+| 17-tpu-bumper | Bumper in TPU that snaps onto the bottom rim |
+| 18-slit-in-crate | Lower part of a real crate, to test label slits and bottom |
+| 19-springy-foot | Label plates with springy arms that click into recesses in the slit |
+| 20-loop-foot | Label plates with a closed springy loop like a lock pin, for the strip of round 19 |
+| 21-long-loop-foot | Loop that bulges along its whole length, with a slit to match and a round wave |
+| 22-dome-foot | Loop with a wide dome and deeper bulges, each plate with its own slit |
+| 23-parallel-foot | Loop with a wide dome whose sides run parallel to the slit |
+| 24-symmetric-foot | The same loop, slit and sides are widest exactly in the middle |
 
 ## 🔧 Rebuild a round
 
