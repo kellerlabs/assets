@@ -1,6 +1,6 @@
 # 🗃️ Crate Drafts
 
-Design history of the closing stations on the [HomeRacker crates](https://github.com/kellerlabs/homeracker/blob/main/models/crates/README.md): 14 rounds, each with its OpenSCAD source and pictures, from round 7 on also with the STLs. The maintained model lives in the homeracker repo.
+Design history of the [HomeRacker crates](https://github.com/kellerlabs/homeracker/blob/main/models/crates/README.md): 16 rounds, each with its OpenSCAD source and pictures, from round 7 on also with print files. The maintained model lives in the homeracker repo.
 
 | Round | Adds |
 |---|---|
@@ -18,7 +18,9 @@ Design history of the closing stations on the [HomeRacker crates](https://github
 | 12-flush-back | Cradle flush with the wall, printed and approved |
 | 13-round-edges | Rounded latch and splice bar, latch 5 |
 | 14-round-ribs | Rounded rib edges, base of the maintained model |
+| 15-slit-taper | Label slits that get tight towards the bottom, three variants to test |
+| 16-lip-grooves | Grooves for stacking lips in the underside of Gridfinity crate and lid |
 
 ## 🔧 Rebuild a round
 
-The sources include HomeRacker's core library. Copy this folder to `models/crates/drafts` in a [homeracker](https://github.com/kellerlabs/homeracker) checkout, then run `python models/crates/drafts/build.py 14-round-ribs`. The script works from round 11 on.
+The sources include HomeRacker's core library. Copy this folder to `models/crates/drafts` in a [homeracker](https://github.com/kellerlabs/homeracker) checkout, then run `python models/crates/drafts/build.py 14-round-ribs`. The script works for rounds 11 to 14.
