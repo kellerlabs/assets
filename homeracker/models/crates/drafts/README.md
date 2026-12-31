@@ -1,6 +1,6 @@
 # 🗃️ Crate Drafts
 
-Design history of the [HomeRacker crates](https://github.com/kellerlabs/homeracker/blob/main/models/crates/README.md): 24 rounds, each with its OpenSCAD source and pictures, from round 7 on also with print files. The maintained model lives in the homeracker repo.
+Design history of the [HomeRacker crates](https://github.com/kellerlabs/homeracker/blob/main/models/crates/README.md): 25 rounds, each with its OpenSCAD source and pictures, from round 7 on also with print files. The maintained model lives in the homeracker repo.
 
 | Round | Adds |
 |---|---|
@@ -28,6 +28,7 @@ Design history of the [HomeRacker crates](https://github.com/kellerlabs/homerack
 | 22-dome-foot | Loop with a wide dome and deeper bulges, each plate with its own slit |
 | 23-parallel-foot | Loop with a wide dome whose sides run parallel to the slit |
 | 24-symmetric-foot | The same loop, slit and sides are widest exactly in the middle |
+| 25-four-line-foot | The same loop with four lines, on the maintained label |
 
 ## 🔧 Rebuild a round
 
